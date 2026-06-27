@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- A simple vinyl disc, tinted with the dms 'afterdark' primary. -->
+    <path android:fillColor="#7B79B5"
+        android:pathData="M54,30a24,24 0,1 0,0.01 0zM54,46a8,8 0,1 1,-0.01 0z"/>
+    <path android:fillColor="#ACABD5"
+        android:pathData="M54,50a4,4 0,1 0,0.01 0z"/>
+</vector>
